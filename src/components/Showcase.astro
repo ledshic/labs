@@ -71,7 +71,19 @@ const spaces = en ? '/en/spaces/' : '/spaces/';
 </html>
 <style is:global>
   :root{--bg:#f7f5ee;--surface:#eeeee4;--ink:#192c24;--muted:#3f574d;--border:#bfcabf;--accent:#235843;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;color-scheme:light}
-  :root[data-theme=lab]{--bg:#0a0d12;--surface:#111a26;--ink:#f4f7fb;--muted:#bbc8d6;--border:#526b85;--accent:#3eb2eb;color-scheme:dark}
+  :root[data-theme=lab]{
+    --bg:#101318;
+    --research-blue:#163D73;
+    --signal-blue:#3679C9;
+    --muted:#E2E7ED;
+    --ink:#F8FAFC;
+    --surface:color-mix(in srgb,var(--research-blue) 28%,var(--bg));
+    --border:color-mix(in srgb,var(--research-blue) 73%,var(--muted));
+    --accent:color-mix(in srgb,var(--signal-blue) 68%,var(--muted));
+    color-scheme:dark;
+  }
+  [data-theme=lab] .motif{color:var(--signal-blue)}
+  [data-theme=lab] nav a[aria-current=page]{background:var(--research-blue);color:var(--ink)}
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
   a{color:inherit;text-underline-offset:.24em}
