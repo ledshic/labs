@@ -20,16 +20,6 @@ export const entries: Record<Locale, Entry[]> = {
       ]
     },
     {
-      "name": "Rimesh",
-      "description": "面向 RimWorld 多人联机的点对点虚拟局域网实验。",
-      "links": [
-        {
-          "label": "源码",
-          "url": "https://github.com/ledshic/Rimesh"
-        }
-      ]
-    },
-    {
       "name": "Video2GIF",
       "description": "把视频转成 GIF 的跨平台桌面工具，支持裁剪、输出设置和适合聊天分享的预设。",
       "links": [
@@ -88,16 +78,6 @@ export const entries: Record<Locale, Entry[]> = {
         {
           "label": "Source",
           "url": "https://github.com/ledshic/qq-ai-companion"
-        }
-      ]
-    },
-    {
-      "name": "Rimesh",
-      "description": "A peer-to-peer virtual LAN experiment for RimWorld multiplayer.",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://github.com/ledshic/Rimesh"
         }
       ]
     },
