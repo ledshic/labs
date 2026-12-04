@@ -45,27 +45,27 @@ export const entries: Record<Locale, Entry[]> = {
       "links": [
         {
           "label": "部队管理",
-          "url": "https://github.com/ledshic/TroopManagerEnhanced"
+          "url": "https://github.com/ledshic/Bannerlord.TroopManagerEnhanced"
         },
         {
           "label": "家族管理",
-          "url": "https://github.com/ledshic/ClanManagerEnhanced"
+          "url": "https://github.com/ledshic/Bannerlord.ClanManagerEnhanced"
         },
         {
           "label": "定居点管理",
-          "url": "https://github.com/ledshic/SettlementManagerEnhanced"
+          "url": "https://github.com/ledshic/Bannerlord.SettlementManagerEnhanced"
         },
         {
           "label": "角色管理",
-          "url": "https://github.com/ledshic/HeroManagerEnhanced"
+          "url": "https://github.com/ledshic/Bannerlord.HeroManagerEnhanced"
         },
         {
           "label": "自动拾取弹药",
-          "url": "https://github.com/ledshic/AutoAmmoPickup"
+          "url": "https://github.com/ledshic/Bannerlord.AutoAmmoPickup"
         },
         {
           "label": "天赋工具",
-          "url": "https://github.com/ledshic/gimeallperks"
+          "url": "https://github.com/ledshic/Bannerlord.gimeallperks"
         }
       ]
     }
@@ -107,27 +107,27 @@ export const entries: Record<Locale, Entry[]> = {
       "links": [
         {
           "label": "Troop Manager",
-          "url": "https://github.com/ledshic/TroopManagerEnhanced"
+          "url": "https://github.com/ledshic/Bannerlord.TroopManagerEnhanced"
         },
         {
           "label": "Clan Manager",
-          "url": "https://github.com/ledshic/ClanManagerEnhanced"
+          "url": "https://github.com/ledshic/Bannerlord.ClanManagerEnhanced"
         },
         {
           "label": "Settlement Manager",
-          "url": "https://github.com/ledshic/SettlementManagerEnhanced"
+          "url": "https://github.com/ledshic/Bannerlord.SettlementManagerEnhanced"
         },
         {
           "label": "Hero Manager",
-          "url": "https://github.com/ledshic/HeroManagerEnhanced"
+          "url": "https://github.com/ledshic/Bannerlord.HeroManagerEnhanced"
         },
         {
           "label": "Auto Ammo Pickup",
-          "url": "https://github.com/ledshic/AutoAmmoPickup"
+          "url": "https://github.com/ledshic/Bannerlord.AutoAmmoPickup"
         },
         {
           "label": "Perk Tool",
-          "url": "https://github.com/ledshic/gimeallperks"
+          "url": "https://github.com/ledshic/Bannerlord.gimeallperks"
         }
       ]
     }
